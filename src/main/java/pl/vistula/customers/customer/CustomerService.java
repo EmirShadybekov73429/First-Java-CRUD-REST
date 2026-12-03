@@ -42,4 +42,7 @@ public class CustomerService {
         Customer existing = findById(id);
         repository.delete(existing);
     }
+    public long count() {
+        return repository.count();
+    }
 }
