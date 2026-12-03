@@ -136,5 +136,5 @@ Screenshots are in the [`doc`](doc) directory:
 
 ## Team collaboration (Pull Requests)
 
-- Partner's PR in this repository (`GET /api/customers/statistics`): **LINK_TO_MERGED_PR_IN_MY_REPO**
-- My PR in partner's repository: **LINK_TO_MERGED_PR_IN_PARTNER_REPO**
+- Partner's PR in this repository (`GET /api/customers/statistics`): https://github.com/EmirShadybekov73429/First-Java-CRUD-REST/pull/1
+- My PR in partner's repository: https://github.com/vadym73380/First-Java-CRUD-REST/pull/1
